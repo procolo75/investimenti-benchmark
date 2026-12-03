@@ -80,12 +80,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2026-12-14",
    "cedola": 0.0,
-   "prezzo": 99.96,
-   "ytm_lordo": 1.5,
-   "ytm_netto": 1.23,
+   "prezzo": 99.95,
+   "ytm_lordo": 2.64,
+   "ytm_netto": 2.31,
    "lotto": 1000,
-   "volume_mln": 2.449,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.208,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005719536",
@@ -93,12 +93,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2026-12-31",
    "cedola": 0.0,
-   "prezzo": 99.81,
-   "ytm_lordo": 2.52,
-   "ytm_netto": 2.2,
+   "prezzo": 99.84,
+   "ytm_lordo": 2.53,
+   "ytm_netto": 2.21,
    "lotto": 1000,
-   "volume_mln": 6.552,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.186,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005689887",
@@ -106,12 +106,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-01-14",
    "cedola": 0.0,
-   "prezzo": 99.7,
-   "ytm_lordo": 2.65,
-   "ytm_netto": 2.32,
+   "prezzo": 99.74,
+   "ytm_lordo": 2.56,
+   "ytm_netto": 2.24,
    "lotto": 1000,
-   "volume_mln": 2.597,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.223,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005725236",
@@ -119,12 +119,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-01-29",
    "cedola": 0.0,
-   "prezzo": 99.57,
-   "ytm_lordo": 2.78,
-   "ytm_netto": 2.43,
+   "prezzo": 99.64,
+   "ytm_lordo": 2.51,
+   "ytm_netto": 2.19,
    "lotto": 1000,
-   "volume_mln": 21.159,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.38,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005695256",
@@ -132,12 +132,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-02-12",
    "cedola": 0.0,
-   "prezzo": 99.47,
+   "prezzo": 99.5,
    "ytm_lordo": 2.77,
    "ytm_netto": 2.42,
    "lotto": 1000,
-   "volume_mln": 3.901,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.013,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005699340",
@@ -145,12 +145,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-03-12",
    "cedola": 0.0,
-   "prezzo": 99.23,
-   "ytm_lordo": 2.91,
-   "ytm_netto": 2.54,
+   "prezzo": 99.25,
+   "ytm_lordo": 2.92,
+   "ytm_netto": 2.55,
    "lotto": 1000,
-   "volume_mln": 4.645,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.449,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005733115",
@@ -158,12 +158,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-03-31",
    "cedola": 0.0,
-   "prezzo": 99.07,
-   "ytm_lordo": 2.94,
-   "ytm_netto": 2.56,
+   "prezzo": 99.11,
+   "ytm_lordo": 2.92,
+   "ytm_netto": 2.55,
    "lotto": 1000,
-   "volume_mln": 3.136,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.767,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005704447",
@@ -171,12 +171,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-04-14",
    "cedola": 0.0,
-   "prezzo": 99.12,
-   "ytm_lordo": 2.47,
-   "ytm_netto": 2.14,
+   "prezzo": 99.0,
+   "ytm_lordo": 2.9,
+   "ytm_netto": 2.53,
    "lotto": 1000,
-   "volume_mln": 2.583,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.842,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005709289",
@@ -184,12 +184,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-05-14",
    "cedola": 0.0,
-   "prezzo": 98.7,
-   "ytm_lordo": 3.0,
-   "ytm_netto": 2.62,
+   "prezzo": 98.73,
+   "ytm_lordo": 2.99,
+   "ytm_netto": 2.61,
    "lotto": 1000,
-   "volume_mln": 3.975,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.029,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005787038",
@@ -197,12 +197,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-05-31",
    "cedola": 0.0,
-   "prezzo": 98.52,
-   "ytm_lordo": 3.09,
-   "ytm_netto": 2.69,
+   "prezzo": 98.56,
+   "ytm_lordo": 3.08,
+   "ytm_netto": 2.68,
    "lotto": 1000,
-   "volume_mln": 6.644,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.459,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005716714",
@@ -210,12 +210,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-06-14",
    "cedola": 0.0,
-   "prezzo": 98.42,
-   "ytm_lordo": 3.07,
-   "ytm_netto": 2.68,
+   "prezzo": 98.5,
+   "ytm_lordo": 2.96,
+   "ytm_netto": 2.58,
    "lotto": 1000,
-   "volume_mln": 5.172,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.381,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005722514",
@@ -223,12 +223,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-07-14",
    "cedola": 0.0,
-   "prezzo": 98.14,
-   "ytm_lordo": 3.12,
-   "ytm_netto": 2.72,
+   "prezzo": 98.21,
+   "ytm_lordo": 3.05,
+   "ytm_netto": 2.66,
    "lotto": 1000,
-   "volume_mln": 5.92,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.042,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005729220",
@@ -236,12 +236,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-08-13",
    "cedola": 0.0,
-   "prezzo": 97.87,
-   "ytm_lordo": 3.16,
-   "ytm_netto": 2.76,
+   "prezzo": 97.92,
+   "ytm_lordo": 3.13,
+   "ytm_netto": 2.73,
    "lotto": 1000,
-   "volume_mln": 2.84,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.641,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005730681",
@@ -249,12 +249,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-09-14",
    "cedola": 0.0,
-   "prezzo": 97.58,
-   "ytm_lordo": 3.19,
-   "ytm_netto": 2.78,
+   "prezzo": 97.66,
+   "ytm_lordo": 3.12,
+   "ytm_netto": 2.72,
    "lotto": 1000,
-   "volume_mln": 1.128,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.09,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005735094",
@@ -262,12 +262,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-10-14",
    "cedola": 0.0,
-   "prezzo": 97.34,
-   "ytm_lordo": 3.17,
-   "ytm_netto": 2.76,
+   "prezzo": 97.35,
+   "ytm_lordo": 3.2,
+   "ytm_netto": 2.79,
    "lotto": 1000,
-   "volume_mln": 2.686,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.968,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005744930",
@@ -275,12 +275,12 @@ window.TASSI = {
    "tipo": "BOT",
    "scadenza": "2027-11-12",
    "cedola": 0.0,
-   "prezzo": 97.07,
-   "ytm_lordo": 3.21,
-   "ytm_netto": 2.79,
+   "prezzo": 97.08,
+   "ytm_lordo": 3.23,
+   "ytm_netto": 2.81,
    "lotto": 1000,
-   "volume_mln": 20.167,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 15.918,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005390874",
@@ -288,12 +288,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-01-15",
    "cedola": 0.85,
-   "prezzo": 99.79,
-   "ytm_lordo": 2.68,
-   "ytm_netto": 2.34,
+   "prezzo": 99.8,
+   "ytm_lordo": 2.74,
+   "ytm_netto": 2.4,
    "lotto": 1000,
-   "volume_mln": 6.33,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.872,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005580045",
@@ -301,12 +301,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-02-15",
    "cedola": 2.95,
-   "prezzo": 100.02,
-   "ytm_lordo": 2.86,
-   "ytm_netto": 2.48,
+   "prezzo": 100.01,
+   "ytm_lordo": 2.91,
+   "ytm_netto": 2.53,
    "lotto": 1000,
-   "volume_mln": 3.231,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.026,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005633794",
@@ -314,12 +314,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-02-25",
    "cedola": 2.55,
-   "prezzo": 99.93,
-   "ytm_lordo": 2.85,
-   "ytm_netto": 2.49,
+   "prezzo": 99.92,
+   "ytm_lordo": 2.92,
+   "ytm_netto": 2.56,
    "lotto": 1000,
-   "volume_mln": 2.514,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.491,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005484552",
@@ -327,12 +327,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-04-01",
    "cedola": 1.1,
-   "prezzo": 99.43,
+   "prezzo": 99.44,
    "ytm_lordo": 2.91,
-   "ytm_netto": 2.54,
+   "ytm_netto": 2.55,
    "lotto": 1000,
-   "volume_mln": 8.297,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.67,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005240830",
@@ -341,11 +341,11 @@ window.TASSI = {
    "scadenza": "2027-06-01",
    "cedola": 2.2,
    "prezzo": 99.62,
-   "ytm_lordo": 3.02,
-   "ytm_netto": 2.64,
+   "ytm_lordo": 3.03,
+   "ytm_netto": 2.65,
    "lotto": 1000,
-   "volume_mln": 13.55,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.093,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005599904",
@@ -353,12 +353,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-07-15",
    "cedola": 3.45,
-   "prezzo": 100.21,
-   "ytm_lordo": 3.15,
-   "ytm_netto": 2.71,
+   "prezzo": 100.22,
+   "ytm_lordo": 3.12,
+   "ytm_netto": 2.68,
    "lotto": 1000,
-   "volume_mln": 6.498,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.91,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005274805",
@@ -366,12 +366,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-08-01",
    "cedola": 2.05,
-   "prezzo": 99.33,
-   "ytm_lordo": 3.12,
-   "ytm_netto": 2.73,
+   "prezzo": 99.36,
+   "ytm_lordo": 3.08,
+   "ytm_netto": 2.7,
    "lotto": 1000,
-   "volume_mln": 3.08,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.526,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005657330",
@@ -379,12 +379,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-08-26",
    "cedola": 2.1,
-   "prezzo": 99.27,
-   "ytm_lordo": 3.15,
-   "ytm_netto": 2.75,
+   "prezzo": 99.32,
+   "ytm_lordo": 3.1,
+   "ytm_netto": 2.71,
    "lotto": 1000,
-   "volume_mln": 3.029,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.145,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005416570",
@@ -392,12 +392,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-09-15",
    "cedola": 0.95,
-   "prezzo": 98.39,
-   "ytm_lordo": 3.06,
-   "ytm_netto": 2.68,
+   "prezzo": 98.45,
+   "ytm_lordo": 3.01,
+   "ytm_netto": 2.64,
    "lotto": 1000,
-   "volume_mln": 10.761,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.132,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005622128",
@@ -405,12 +405,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-10-15",
    "cedola": 2.7,
-   "prezzo": 99.6,
-   "ytm_lordo": 3.19,
-   "ytm_netto": 2.79,
+   "prezzo": 99.61,
+   "ytm_lordo": 3.18,
+   "ytm_netto": 2.78,
    "lotto": 1000,
-   "volume_mln": 14.513,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.898,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0001174611",
@@ -418,12 +418,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-11-01",
    "cedola": 6.5,
-   "prezzo": 102.91,
-   "ytm_lordo": 3.25,
-   "ytm_netto": 2.45,
+   "prezzo": 102.92,
+   "ytm_lordo": 3.2,
+   "ytm_netto": 2.4,
    "lotto": 1000,
-   "volume_mln": 6.214,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.011,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005500068",
@@ -431,12 +431,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2027-12-01",
    "cedola": 2.65,
-   "prezzo": 99.46,
-   "ytm_lordo": 3.24,
-   "ytm_netto": 2.83,
+   "prezzo": 99.5,
+   "ytm_lordo": 3.2,
+   "ytm_netto": 2.8,
    "lotto": 1000,
-   "volume_mln": 21.003,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 28.367,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005323032",
@@ -444,12 +444,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-02-01",
    "cedola": 2.0,
-   "prezzo": 98.55,
-   "ytm_lordo": 3.3,
-   "ytm_netto": 2.89,
+   "prezzo": 98.68,
+   "ytm_lordo": 3.2,
+   "ytm_netto": 2.8,
    "lotto": 1000,
-   "volume_mln": 2.804,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.024,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005692410",
@@ -457,12 +457,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-02-28",
    "cedola": 2.2,
-   "prezzo": 98.65,
-   "ytm_lordo": 3.35,
-   "ytm_netto": 2.93,
+   "prezzo": 98.76,
+   "ytm_lordo": 3.26,
+   "ytm_netto": 2.85,
    "lotto": 1000,
-   "volume_mln": 3.352,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.545,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005433690",
@@ -470,12 +470,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-03-15",
    "cedola": 0.25,
-   "prezzo": 96.29,
-   "ytm_lordo": 3.25,
-   "ytm_netto": 2.85,
+   "prezzo": 96.35,
+   "ytm_lordo": 3.23,
+   "ytm_netto": 2.83,
    "lotto": 1000,
-   "volume_mln": 5.06,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.43,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005521981",
@@ -483,12 +483,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-04-01",
    "cedola": 3.4,
-   "prezzo": 100.12,
-   "ytm_lordo": 3.33,
-   "ytm_netto": 2.89,
+   "prezzo": 100.15,
+   "ytm_lordo": 3.3,
+   "ytm_netto": 2.86,
    "lotto": 1000,
-   "volume_mln": 2.979,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.229,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005641029",
@@ -496,12 +496,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-06-15",
    "cedola": 2.65,
-   "prezzo": 98.97,
-   "ytm_lordo": 3.37,
-   "ytm_netto": 2.95,
+   "prezzo": 99.05,
+   "ytm_lordo": 3.32,
+   "ytm_netto": 2.91,
    "lotto": 1000,
-   "volume_mln": 9.64,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.773,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005445306",
@@ -509,12 +509,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-07-15",
    "cedola": 0.5,
-   "prezzo": 95.67,
-   "ytm_lordo": 3.3,
-   "ytm_netto": 2.9,
+   "prezzo": 95.77,
+   "ytm_lordo": 3.25,
+   "ytm_netto": 2.85,
    "lotto": 1000,
-   "volume_mln": 6.536,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.51,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005548315",
@@ -522,12 +522,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-08-01",
    "cedola": 3.8,
-   "prezzo": 100.69,
-   "ytm_lordo": 3.4,
-   "ytm_netto": 2.92,
+   "prezzo": 100.76,
+   "ytm_lordo": 3.35,
+   "ytm_netto": 2.87,
    "lotto": 1000,
-   "volume_mln": 2.694,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.525,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0004889033",
@@ -535,12 +535,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-09-01",
    "cedola": 4.75,
-   "prezzo": 102.3,
-   "ytm_lordo": 3.4,
-   "ytm_netto": 2.81,
+   "prezzo": 102.4,
+   "ytm_lordo": 3.33,
+   "ytm_netto": 2.74,
    "lotto": 1000,
-   "volume_mln": 2.905,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.008,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005729733",
@@ -548,12 +548,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-10-30",
    "cedola": 3.0,
-   "prezzo": 99.21,
-   "ytm_lordo": 3.46,
-   "ytm_netto": 3.02,
+   "prezzo": 99.3,
+   "ytm_lordo": 3.41,
+   "ytm_netto": 2.98,
    "lotto": 1000,
-   "volume_mln": 12.874,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 15.283,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005340929",
@@ -561,12 +561,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2028-12-01",
    "cedola": 2.8,
-   "prezzo": 98.94,
-   "ytm_lordo": 3.38,
-   "ytm_netto": 2.96,
+   "prezzo": 99.02,
+   "ytm_lordo": 3.34,
+   "ytm_netto": 2.92,
    "lotto": 1000,
-   "volume_mln": 9.471,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.681,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005660052",
@@ -574,12 +574,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-01-15",
    "cedola": 2.35,
-   "prezzo": 97.81,
-   "ytm_lordo": 3.46,
-   "ytm_netto": 3.03,
+   "prezzo": 97.87,
+   "ytm_lordo": 3.43,
+   "ytm_netto": 3.0,
    "lotto": 1000,
-   "volume_mln": 3.807,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.931,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005566408",
@@ -587,12 +587,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-02-01",
    "cedola": 4.1,
-   "prezzo": 101.32,
-   "ytm_lordo": 3.49,
-   "ytm_netto": 2.95,
+   "prezzo": 101.4,
+   "ytm_lordo": 3.45,
+   "ytm_netto": 2.9,
    "lotto": 1000,
-   "volume_mln": 8.029,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.549,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005467482",
@@ -600,12 +600,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-02-15",
    "cedola": 0.45,
-   "prezzo": 93.88,
-   "ytm_lordo": 3.38,
-   "ytm_netto": 2.97,
+   "prezzo": 93.94,
+   "ytm_lordo": 3.37,
+   "ytm_netto": 2.96,
    "lotto": 1000,
-   "volume_mln": 12.764,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.437,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005689960",
@@ -613,12 +613,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-03-15",
    "cedola": 2.4,
-   "prezzo": 97.68,
-   "ytm_lordo": 3.5,
-   "ytm_netto": 3.06,
+   "prezzo": 97.8,
+   "ytm_lordo": 3.45,
+   "ytm_netto": 3.02,
    "lotto": 1000,
-   "volume_mln": 4.36,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.289,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005495731",
@@ -626,12 +626,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-06-15",
    "cedola": 2.8,
-   "prezzo": 98.35,
-   "ytm_lordo": 3.52,
-   "ytm_netto": 3.08,
+   "prezzo": 98.48,
+   "ytm_lordo": 3.47,
+   "ytm_netto": 3.03,
    "lotto": 1000,
-   "volume_mln": 4.63,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 9.509,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005584849",
@@ -639,12 +639,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-07-01",
    "cedola": 3.35,
-   "prezzo": 100.15,
-   "ytm_lordo": 3.32,
-   "ytm_netto": 2.89,
+   "prezzo": 99.71,
+   "ytm_lordo": 3.5,
+   "ytm_netto": 3.06,
    "lotto": 1000,
-   "volume_mln": 10.288,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 11.073,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005365165",
@@ -652,12 +652,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-08-01",
    "cedola": 3.0,
-   "prezzo": 98.78,
-   "ytm_lordo": 3.52,
-   "ytm_netto": 3.08,
+   "prezzo": 98.93,
+   "ytm_lordo": 3.46,
+   "ytm_netto": 3.02,
    "lotto": 1000,
-   "volume_mln": 9.155,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 13.85,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005716839",
@@ -665,12 +665,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-09-15",
    "cedola": 3.0,
-   "prezzo": 98.52,
-   "ytm_lordo": 3.59,
-   "ytm_netto": 3.14,
+   "prezzo": 98.69,
+   "ytm_lordo": 3.53,
+   "ytm_netto": 3.09,
    "lotto": 1000,
-   "volume_mln": 26.929,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 19.861,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005611055",
@@ -678,12 +678,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-10-01",
    "cedola": 3.0,
-   "prezzo": 98.52,
-   "ytm_lordo": 3.58,
-   "ytm_netto": 3.14,
+   "prezzo": 98.65,
+   "ytm_lordo": 3.54,
+   "ytm_netto": 3.09,
    "lotto": 1000,
-   "volume_mln": 9.965,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 13.697,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0001278511",
@@ -691,12 +691,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-11-01",
    "cedola": 5.25,
-   "prezzo": 104.76,
-   "ytm_lordo": 3.54,
-   "ytm_netto": 2.9,
+   "prezzo": 104.89,
+   "ytm_lordo": 3.49,
+   "ytm_netto": 2.84,
    "lotto": 1000,
-   "volume_mln": 7.692,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.077,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005519787",
@@ -704,12 +704,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2029-12-15",
    "cedola": 3.85,
-   "prezzo": 100.75,
-   "ytm_lordo": 3.62,
-   "ytm_netto": 3.13,
+   "prezzo": 100.87,
+   "ytm_lordo": 3.58,
+   "ytm_netto": 3.09,
    "lotto": 1000,
-   "volume_mln": 7.72,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.45,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005024234",
@@ -717,12 +717,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-03-01",
    "cedola": 3.5,
-   "prezzo": 99.84,
-   "ytm_lordo": 3.58,
-   "ytm_netto": 3.14,
+   "prezzo": 100.02,
+   "ytm_lordo": 3.52,
+   "ytm_netto": 3.08,
    "lotto": 1000,
-   "volume_mln": 5.834,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.577,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005383309",
@@ -730,12 +730,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-04-01",
    "cedola": 1.35,
-   "prezzo": 93.11,
-   "ytm_lordo": 3.6,
-   "ytm_netto": 3.16,
+   "prezzo": 93.29,
+   "ytm_lordo": 3.54,
+   "ytm_netto": 3.11,
    "lotto": 1000,
-   "volume_mln": 2.855,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.866,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005542797",
@@ -743,12 +743,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-06-15",
    "cedola": 3.7,
-   "prezzo": 100.15,
-   "ytm_lordo": 3.69,
-   "ytm_netto": 3.19,
+   "prezzo": 100.3,
+   "ytm_lordo": 3.64,
+   "ytm_netto": 3.15,
    "lotto": 1000,
-   "volume_mln": 7.91,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.435,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005637399",
@@ -756,12 +756,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-07-01",
    "cedola": 2.95,
-   "prezzo": 97.65,
-   "ytm_lordo": 3.69,
-   "ytm_netto": 3.23,
+   "prezzo": 97.8,
+   "ytm_lordo": 3.65,
+   "ytm_netto": 3.19,
    "lotto": 1000,
-   "volume_mln": 4.432,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.689,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005403396",
@@ -769,12 +769,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-08-01",
    "cedola": 0.95,
-   "prezzo": 90.94,
-   "ytm_lordo": 3.65,
-   "ytm_netto": 3.21,
+   "prezzo": 91.08,
+   "ytm_lordo": 3.61,
+   "ytm_netto": 3.17,
    "lotto": 1000,
-   "volume_mln": 16.22,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.336,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005654642",
@@ -782,12 +782,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-10-01",
    "cedola": 2.7,
-   "prezzo": 96.5,
-   "ytm_lordo": 3.72,
-   "ytm_netto": 3.26,
+   "prezzo": 96.68,
+   "ytm_lordo": 3.67,
+   "ytm_netto": 3.21,
    "lotto": 1000,
-   "volume_mln": 3.798,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.917,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005561888",
@@ -795,12 +795,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-11-15",
    "cedola": 4.0,
-   "prezzo": 101.08,
-   "ytm_lordo": 3.74,
-   "ytm_netto": 3.22,
+   "prezzo": 101.25,
+   "ytm_lordo": 3.69,
+   "ytm_netto": 3.17,
    "lotto": 1000,
-   "volume_mln": 3.454,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.841,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005413171",
@@ -808,12 +808,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2030-12-01",
    "cedola": 1.65,
-   "prezzo": 92.58,
-   "ytm_lordo": 3.7,
-   "ytm_netto": 3.24,
+   "prezzo": 92.78,
+   "ytm_lordo": 3.64,
+   "ytm_netto": 3.2,
    "lotto": 1000,
-   "volume_mln": 3.803,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.003,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005671273",
@@ -821,12 +821,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-02-01",
    "cedola": 2.85,
-   "prezzo": 96.62,
-   "ytm_lordo": 3.77,
-   "ytm_netto": 3.3,
+   "prezzo": 96.8,
+   "ytm_lordo": 3.72,
+   "ytm_netto": 3.26,
    "lotto": 1000,
-   "volume_mln": 1.05,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.124,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005580094",
@@ -834,12 +834,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-02-15",
    "cedola": 3.5,
-   "prezzo": 99.09,
-   "ytm_lordo": 3.77,
-   "ytm_netto": 3.3,
+   "prezzo": 99.25,
+   "ytm_lordo": 3.73,
+   "ytm_netto": 3.26,
    "lotto": 1000,
-   "volume_mln": 10.436,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 12.566,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005422891",
@@ -847,12 +847,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-04-01",
    "cedola": 0.9,
-   "prezzo": 88.89,
-   "ytm_lordo": 3.74,
-   "ytm_netto": 3.29,
+   "prezzo": 89.11,
+   "ytm_lordo": 3.68,
+   "ytm_netto": 3.24,
    "lotto": 1000,
-   "volume_mln": 1.033,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.359,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0001444378",
@@ -860,12 +860,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-05-01",
    "cedola": 6.0,
-   "prezzo": 109.22,
-   "ytm_lordo": 3.75,
-   "ytm_netto": 3.03,
+   "prezzo": 109.42,
+   "ytm_lordo": 3.7,
+   "ytm_netto": 2.97,
    "lotto": 1000,
-   "volume_mln": 4.805,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.711,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005707614",
@@ -873,12 +873,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-06-01",
    "cedola": 3.15,
-   "prezzo": 97.49,
-   "ytm_lordo": 3.8,
-   "ytm_netto": 3.32,
+   "prezzo": 97.64,
+   "ytm_lordo": 3.76,
+   "ytm_netto": 3.29,
    "lotto": 1000,
-   "volume_mln": 2.786,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.165,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005595803",
@@ -886,12 +886,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-07-15",
    "cedola": 3.45,
-   "prezzo": 98.69,
-   "ytm_lordo": 3.8,
-   "ytm_netto": 3.32,
+   "prezzo": 98.86,
+   "ytm_lordo": 3.76,
+   "ytm_netto": 3.29,
    "lotto": 1000,
-   "volume_mln": 4.423,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 22.357,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005436693",
@@ -899,12 +899,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-08-01",
    "cedola": 0.6,
-   "prezzo": 86.75,
-   "ytm_lordo": 3.76,
-   "ytm_netto": 3.31,
+   "prezzo": 86.93,
+   "ytm_lordo": 3.72,
+   "ytm_netto": 3.27,
    "lotto": 1000,
-   "volume_mln": 3.373,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.511,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005542359",
@@ -912,12 +912,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-10-30",
    "cedola": 4.0,
-   "prezzo": 101.07,
-   "ytm_lordo": 3.79,
-   "ytm_netto": 3.29,
+   "prezzo": 101.32,
+   "ytm_lordo": 3.74,
+   "ytm_netto": 3.23,
    "lotto": 1000,
-   "volume_mln": 1.602,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.443,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005619546",
@@ -925,12 +925,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-11-15",
    "cedola": 3.15,
-   "prezzo": 97.15,
-   "ytm_lordo": 3.82,
-   "ytm_netto": 3.35,
+   "prezzo": 97.33,
+   "ytm_lordo": 3.78,
+   "ytm_netto": 3.31,
    "lotto": 1000,
-   "volume_mln": 10.078,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 17.141,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005449969",
@@ -938,12 +938,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2031-12-01",
    "cedola": 0.95,
-   "prezzo": 87.29,
-   "ytm_lordo": 3.8,
-   "ytm_netto": 3.35,
+   "prezzo": 87.45,
+   "ytm_lordo": 3.77,
+   "ytm_netto": 3.32,
    "lotto": 1000,
-   "volume_mln": 1.963,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.035,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005733636",
@@ -951,12 +951,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-02-01",
    "cedola": 3.95,
-   "prezzo": 100.48,
-   "ytm_lordo": 3.88,
-   "ytm_netto": 3.37,
+   "prezzo": 100.81,
+   "ytm_lordo": 3.81,
+   "ytm_netto": 3.3,
    "lotto": 1000,
-   "volume_mln": 4.987,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 9.895,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005094088",
@@ -964,12 +964,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-03-01",
    "cedola": 1.65,
-   "prezzo": 89.81,
-   "ytm_lordo": 3.85,
-   "ytm_netto": 3.38,
+   "prezzo": 90.06,
+   "ytm_lordo": 3.8,
+   "ytm_netto": 3.34,
    "lotto": 1000,
-   "volume_mln": 3.565,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.98,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005466013",
@@ -977,12 +977,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-06-01",
    "cedola": 0.95,
-   "prezzo": 85.89,
-   "ytm_lordo": 3.86,
-   "ytm_netto": 3.4,
+   "prezzo": 86.1,
+   "ytm_lordo": 3.82,
+   "ytm_netto": 3.36,
    "lotto": 1000,
-   "volume_mln": 4.317,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.939,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005647265",
@@ -990,12 +990,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-07-15",
    "cedola": 3.25,
-   "prezzo": 96.78,
-   "ytm_lordo": 3.93,
-   "ytm_netto": 3.44,
+   "prezzo": 97.09,
+   "ytm_lordo": 3.87,
+   "ytm_netto": 3.39,
    "lotto": 1000,
-   "volume_mln": 4.561,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.6,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005668220",
@@ -1003,12 +1003,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-11-15",
    "cedola": 3.25,
-   "prezzo": 96.46,
-   "ytm_lordo": 3.96,
-   "ytm_netto": 3.47,
+   "prezzo": 96.69,
+   "ytm_lordo": 3.92,
+   "ytm_netto": 3.43,
    "lotto": 1000,
-   "volume_mln": 19.859,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.862,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005494239",
@@ -1016,12 +1016,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2032-12-01",
    "cedola": 2.5,
-   "prezzo": 92.69,
-   "ytm_lordo": 3.92,
-   "ytm_netto": 3.44,
+   "prezzo": 92.98,
+   "ytm_lordo": 3.86,
+   "ytm_netto": 3.39,
    "lotto": 1000,
-   "volume_mln": 7.304,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 10.28,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0003256820",
@@ -1029,12 +1029,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-02-01",
    "cedola": 5.75,
-   "prezzo": 109.81,
-   "ytm_lordo": 3.98,
-   "ytm_netto": 3.29,
+   "prezzo": 110.1,
+   "ytm_lordo": 3.92,
+   "ytm_netto": 3.23,
    "lotto": 1000,
-   "volume_mln": 0.839,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.341,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005689994",
@@ -1042,12 +1042,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-03-15",
    "cedola": 3.15,
-   "prezzo": 95.67,
-   "ytm_lordo": 3.97,
-   "ytm_netto": 3.48,
+   "prezzo": 95.87,
+   "ytm_lordo": 3.94,
+   "ytm_netto": 3.45,
    "lotto": 1000,
-   "volume_mln": 0.686,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.806,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005518128",
@@ -1055,12 +1055,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-05-01",
    "cedola": 4.4,
-   "prezzo": 102.47,
-   "ytm_lordo": 4.0,
-   "ytm_netto": 3.45,
+   "prezzo": 102.78,
+   "ytm_lordo": 3.94,
+   "ytm_netto": 3.39,
    "lotto": 1000,
-   "volume_mln": 5.502,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.27,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005704868",
@@ -1068,12 +1068,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-06-15",
    "cedola": 3.3,
-   "prezzo": 96.04,
-   "ytm_lordo": 4.04,
-   "ytm_netto": 3.53,
+   "prezzo": 96.29,
+   "ytm_lordo": 3.99,
+   "ytm_netto": 3.5,
    "lotto": 1000,
-   "volume_mln": 1.809,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.482,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005240350",
@@ -1081,12 +1081,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-09-01",
    "cedola": 2.45,
-   "prezzo": 91.16,
-   "ytm_lordo": 3.99,
-   "ytm_netto": 3.51,
+   "prezzo": 91.4,
+   "ytm_lordo": 3.95,
+   "ytm_netto": 3.47,
    "lotto": 1000,
-   "volume_mln": 3.689,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.052,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005722845",
@@ -1094,12 +1094,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-09-15",
    "cedola": 3.35,
-   "prezzo": 96.01,
-   "ytm_lordo": 4.07,
-   "ytm_netto": 3.56,
+   "prezzo": 96.37,
+   "ytm_lordo": 4.0,
+   "ytm_netto": 3.51,
    "lotto": 1000,
-   "volume_mln": 2.293,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 14.876,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005544082",
@@ -1107,12 +1107,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2033-11-01",
    "cedola": 4.35,
-   "prezzo": 101.88,
-   "ytm_lordo": 4.08,
-   "ytm_netto": 3.53,
+   "prezzo": 102.14,
+   "ytm_lordo": 4.03,
+   "ytm_netto": 3.48,
    "lotto": 1000,
-   "volume_mln": 3.943,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 10.677,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005560948",
@@ -1120,12 +1120,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2034-03-01",
    "cedola": 4.2,
-   "prezzo": 100.83,
-   "ytm_lordo": 4.11,
-   "ytm_netto": 3.58,
+   "prezzo": 101.16,
+   "ytm_lordo": 4.05,
+   "ytm_netto": 3.52,
    "lotto": 1000,
-   "volume_mln": 4.993,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.27,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005584856",
@@ -1133,12 +1133,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2034-07-01",
    "cedola": 3.85,
-   "prezzo": 98.41,
-   "ytm_lordo": 4.14,
-   "ytm_netto": 3.62,
+   "prezzo": 98.72,
+   "ytm_lordo": 4.09,
+   "ytm_netto": 3.58,
    "lotto": 1000,
-   "volume_mln": 6.218,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.452,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0003535157",
@@ -1146,12 +1146,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2034-08-01",
    "cedola": 5.0,
-   "prezzo": 105.92,
-   "ytm_lordo": 4.13,
-   "ytm_netto": 3.52,
+   "prezzo": 106.24,
+   "ytm_lordo": 4.09,
+   "ytm_netto": 3.47,
    "lotto": 1000,
-   "volume_mln": 4.007,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.28,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005607970",
@@ -1159,12 +1159,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2035-02-01",
    "cedola": 3.85,
-   "prezzo": 97.88,
-   "ytm_lordo": 4.2,
-   "ytm_netto": 3.68,
+   "prezzo": 98.17,
+   "ytm_lordo": 4.16,
+   "ytm_netto": 3.64,
    "lotto": 1000,
-   "volume_mln": 5.002,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.603,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005358806",
@@ -1172,12 +1172,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2035-03-01",
    "cedola": 3.35,
-   "prezzo": 94.6,
-   "ytm_lordo": 4.17,
-   "ytm_netto": 3.66,
+   "prezzo": 94.9,
+   "ytm_lordo": 4.13,
+   "ytm_netto": 3.62,
    "lotto": 1000,
-   "volume_mln": 6.957,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 9.635,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005508590",
@@ -1185,12 +1185,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2035-04-30",
    "cedola": 4.0,
-   "prezzo": 99.02,
-   "ytm_lordo": 4.18,
-   "ytm_netto": 3.66,
+   "prezzo": 99.31,
+   "ytm_lordo": 4.14,
+   "ytm_netto": 3.62,
    "lotto": 1000,
-   "volume_mln": 5.989,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.582,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005631590",
@@ -1198,12 +1198,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2035-08-01",
    "cedola": 3.65,
-   "prezzo": 96.0,
-   "ytm_lordo": 4.25,
-   "ytm_netto": 3.72,
+   "prezzo": 96.38,
+   "ytm_lordo": 4.2,
+   "ytm_netto": 3.67,
    "lotto": 1000,
-   "volume_mln": 3.709,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.926,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005648149",
@@ -1211,12 +1211,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2035-10-01",
    "cedola": 3.6,
-   "prezzo": 95.48,
-   "ytm_lordo": 4.26,
-   "ytm_netto": 3.73,
+   "prezzo": 95.85,
+   "ytm_lordo": 4.21,
+   "ytm_netto": 3.69,
    "lotto": 1000,
-   "volume_mln": 12.141,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.535,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005676504",
@@ -1224,12 +1224,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2036-02-01",
    "cedola": 3.45,
-   "prezzo": 94.06,
-   "ytm_lordo": 4.28,
-   "ytm_netto": 3.75,
+   "prezzo": 94.36,
+   "ytm_lordo": 4.24,
+   "ytm_netto": 3.72,
    "lotto": 1000,
-   "volume_mln": 4.616,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 9.622,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005402117",
@@ -1237,12 +1237,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2036-03-01",
    "cedola": 1.45,
-   "prezzo": 78.95,
-   "ytm_lordo": 4.27,
-   "ytm_netto": 3.78,
+   "prezzo": 79.25,
+   "ytm_lordo": 4.23,
+   "ytm_netto": 3.74,
    "lotto": 1000,
-   "volume_mln": 5.915,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.427,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005706285",
@@ -1250,12 +1250,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2036-07-01",
    "cedola": 3.8,
-   "prezzo": 96.3,
-   "ytm_lordo": 4.32,
-   "ytm_netto": 3.78,
+   "prezzo": 96.62,
+   "ytm_lordo": 4.28,
+   "ytm_netto": 3.75,
    "lotto": 1000,
-   "volume_mln": 5.397,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.829,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005177909",
@@ -1263,12 +1263,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2036-09-01",
    "cedola": 2.25,
-   "prezzo": 84.16,
-   "ytm_lordo": 4.3,
-   "ytm_netto": 3.79,
+   "prezzo": 84.54,
+   "ytm_lordo": 4.24,
+   "ytm_netto": 3.74,
    "lotto": 1000,
-   "volume_mln": 1.583,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.329,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005729931",
@@ -1276,12 +1276,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2036-10-01",
    "cedola": 4.0,
-   "prezzo": 97.59,
-   "ytm_lordo": 4.35,
-   "ytm_netto": 3.8,
+   "prezzo": 97.89,
+   "ytm_lordo": 4.31,
+   "ytm_netto": 3.77,
    "lotto": 1000,
-   "volume_mln": 23.114,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.6,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0003934657",
@@ -1289,12 +1289,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2037-02-01",
    "cedola": 4.0,
-   "prezzo": 97.81,
-   "ytm_lordo": 4.31,
-   "ytm_netto": 3.77,
+   "prezzo": 98.19,
+   "ytm_lordo": 4.26,
+   "ytm_netto": 3.73,
    "lotto": 1000,
-   "volume_mln": 32.535,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 19.195,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005433195",
@@ -1302,12 +1302,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2037-03-01",
    "cedola": 0.95,
-   "prezzo": 72.45,
-   "ytm_lordo": 4.35,
-   "ytm_netto": 3.87,
+   "prezzo": 72.78,
+   "ytm_lordo": 4.31,
+   "ytm_netto": 3.83,
    "lotto": 1000,
-   "volume_mln": 13.501,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.431,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005596470",
@@ -1315,12 +1315,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2037-10-30",
    "cedola": 4.05,
-   "prezzo": 97.36,
-   "ytm_lordo": 4.4,
-   "ytm_netto": 3.85,
+   "prezzo": 97.9,
+   "ytm_lordo": 4.34,
+   "ytm_netto": 3.8,
    "lotto": 1000,
-   "volume_mln": 8.082,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.081,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005496770",
@@ -1328,12 +1328,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2038-03-01",
    "cedola": 3.25,
-   "prezzo": 90.05,
-   "ytm_lordo": 4.43,
-   "ytm_netto": 3.89,
+   "prezzo": 90.43,
+   "ytm_lordo": 4.38,
+   "ytm_netto": 3.85,
    "lotto": 1000,
-   "volume_mln": 8.321,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 9.067,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005321325",
@@ -1341,12 +1341,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2038-09-01",
    "cedola": 2.95,
-   "prezzo": 86.79,
-   "ytm_lordo": 4.45,
-   "ytm_netto": 3.92,
+   "prezzo": 87.24,
+   "ytm_lordo": 4.4,
+   "ytm_netto": 3.87,
    "lotto": 1000,
-   "volume_mln": 6.79,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.546,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005733099",
@@ -1354,12 +1354,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2038-10-30",
    "cedola": 4.4,
-   "prezzo": 99.66,
-   "ytm_lordo": 4.49,
-   "ytm_netto": 3.92,
+   "prezzo": 100.34,
+   "ytm_lordo": 4.41,
+   "ytm_netto": 3.85,
    "lotto": 1000,
-   "volume_mln": 11.116,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.632,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0004286966",
@@ -1367,12 +1367,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2039-08-01",
    "cedola": 5.0,
-   "prezzo": 105.23,
-   "ytm_lordo": 4.5,
-   "ytm_netto": 3.89,
+   "prezzo": 105.76,
+   "ytm_lordo": 4.45,
+   "ytm_netto": 3.83,
    "lotto": 1000,
-   "volume_mln": 0.865,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.052,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005582421",
@@ -1380,12 +1380,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2039-10-01",
    "cedola": 4.15,
-   "prezzo": 96.8,
-   "ytm_lordo": 4.53,
-   "ytm_netto": 3.97,
+   "prezzo": 97.23,
+   "ytm_lordo": 4.48,
+   "ytm_netto": 3.92,
    "lotto": 1000,
-   "volume_mln": 12.869,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.71,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005377152",
@@ -1393,12 +1393,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2040-03-01",
    "cedola": 3.1,
-   "prezzo": 86.27,
-   "ytm_lordo": 4.54,
-   "ytm_netto": 3.99,
+   "prezzo": 86.7,
+   "ytm_lordo": 4.49,
+   "ytm_netto": 3.95,
    "lotto": 1000,
-   "volume_mln": 2.531,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.262,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0004532559",
@@ -1406,12 +1406,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2040-09-01",
    "cedola": 5.0,
-   "prezzo": 105.17,
-   "ytm_lordo": 4.54,
-   "ytm_netto": 3.92,
+   "prezzo": 105.8,
+   "ytm_lordo": 4.48,
+   "ytm_netto": 3.86,
    "lotto": 1000,
-   "volume_mln": 7.067,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.787,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005635583",
@@ -1419,12 +1419,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2040-10-01",
    "cedola": 3.85,
-   "prezzo": 92.92,
-   "ytm_lordo": 4.6,
-   "ytm_netto": 4.03,
+   "prezzo": 93.46,
+   "ytm_lordo": 4.54,
+   "ytm_netto": 3.98,
    "lotto": 1000,
-   "volume_mln": 7.155,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.171,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005421703",
@@ -1432,12 +1432,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2041-03-01",
    "cedola": 1.8,
-   "prezzo": 71.39,
-   "ytm_lordo": 4.6,
-   "ytm_netto": 4.09,
+   "prezzo": 71.85,
+   "ytm_lordo": 4.55,
+   "ytm_netto": 4.04,
    "lotto": 1000,
-   "volume_mln": 1.829,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.644,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005694630",
@@ -1445,12 +1445,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2041-10-01",
    "cedola": 3.95,
-   "prezzo": 92.98,
-   "ytm_lordo": 4.66,
-   "ytm_netto": 4.09,
+   "prezzo": 93.44,
+   "ytm_lordo": 4.62,
+   "ytm_netto": 4.05,
    "lotto": 1000,
-   "volume_mln": 4.175,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 10.498,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005530032",
@@ -1458,12 +1458,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2043-09-01",
    "cedola": 4.45,
-   "prezzo": 97.51,
-   "ytm_lordo": 4.72,
-   "ytm_netto": 4.13,
+   "prezzo": 98.13,
+   "ytm_lordo": 4.66,
+   "ytm_netto": 4.08,
    "lotto": 1000,
-   "volume_mln": 19.008,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.602,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0004923998",
@@ -1471,12 +1471,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2044-09-01",
    "cedola": 4.75,
-   "prezzo": 101.13,
-   "ytm_lordo": 4.71,
-   "ytm_netto": 4.11,
+   "prezzo": 101.65,
+   "ytm_lordo": 4.66,
+   "ytm_netto": 4.06,
    "lotto": 1000,
-   "volume_mln": 7.846,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.568,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005438004",
@@ -1484,12 +1484,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2045-04-30",
    "cedola": 1.5,
-   "prezzo": 61.04,
-   "ytm_lordo": 4.74,
-   "ytm_netto": 4.24,
+   "prezzo": 61.54,
+   "ytm_lordo": 4.68,
+   "ytm_netto": 4.19,
    "lotto": 1000,
-   "volume_mln": 3.891,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.316,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005631608",
@@ -1497,12 +1497,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2046-04-30",
    "cedola": 4.1,
-   "prezzo": 92.13,
-   "ytm_lordo": 4.78,
-   "ytm_netto": 4.19,
+   "prezzo": 92.81,
+   "ytm_lordo": 4.72,
+   "ytm_netto": 4.14,
    "lotto": 1000,
-   "volume_mln": 6.266,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 4.098,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005083057",
@@ -1510,12 +1510,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2046-09-01",
    "cedola": 3.25,
-   "prezzo": 81.02,
-   "ytm_lordo": 4.8,
-   "ytm_netto": 4.23,
+   "prezzo": 81.61,
+   "ytm_lordo": 4.74,
+   "ytm_netto": 4.18,
    "lotto": 1000,
-   "volume_mln": 8.328,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 10.737,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005162828",
@@ -1523,12 +1523,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2047-03-01",
    "cedola": 2.7,
-   "prezzo": 73.56,
-   "ytm_lordo": 4.8,
-   "ytm_netto": 4.26,
+   "prezzo": 74.27,
+   "ytm_lordo": 4.74,
+   "ytm_netto": 4.2,
    "lotto": 1000,
-   "volume_mln": 8.316,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.94,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005273013",
@@ -1536,12 +1536,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2048-03-01",
    "cedola": 3.45,
-   "prezzo": 82.64,
-   "ytm_lordo": 4.81,
-   "ytm_netto": 4.24,
+   "prezzo": 83.3,
+   "ytm_lordo": 4.76,
+   "ytm_netto": 4.19,
    "lotto": 1000,
-   "volume_mln": 9.475,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 5.704,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005363111",
@@ -1549,12 +1549,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2049-09-01",
    "cedola": 3.85,
-   "prezzo": 87.26,
-   "ytm_lordo": 4.83,
-   "ytm_netto": 4.25,
+   "prezzo": 87.89,
+   "ytm_lordo": 4.78,
+   "ytm_netto": 4.2,
    "lotto": 1000,
-   "volume_mln": 9.315,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 7.431,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005398406",
@@ -1562,12 +1562,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2050-09-01",
    "cedola": 2.45,
-   "prezzo": 67.0,
-   "ytm_lordo": 4.85,
-   "ytm_netto": 4.31,
+   "prezzo": 67.58,
+   "ytm_lordo": 4.8,
+   "ytm_netto": 4.26,
    "lotto": 1000,
-   "volume_mln": 5.529,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.983,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005425233",
@@ -1575,12 +1575,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2051-09-01",
    "cedola": 1.7,
-   "prezzo": 55.66,
-   "ytm_lordo": 4.83,
-   "ytm_netto": 4.33,
+   "prezzo": 56.08,
+   "ytm_lordo": 4.79,
+   "ytm_netto": 4.29,
    "lotto": 1000,
-   "volume_mln": 21.84,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 14.154,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005480980",
@@ -1588,12 +1588,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2052-09-01",
    "cedola": 2.15,
-   "prezzo": 61.08,
-   "ytm_lordo": 4.86,
-   "ytm_netto": 4.33,
+   "prezzo": 61.55,
+   "ytm_lordo": 4.81,
+   "ytm_netto": 4.29,
    "lotto": 1000,
-   "volume_mln": 13.182,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 3.19,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005534141",
@@ -1601,12 +1601,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2053-10-01",
    "cedola": 4.5,
-   "prezzo": 94.59,
-   "ytm_lordo": 4.92,
-   "ytm_netto": 4.31,
+   "prezzo": 95.32,
+   "ytm_lordo": 4.87,
+   "ytm_netto": 4.26,
    "lotto": 1000,
-   "volume_mln": 23.681,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 12.548,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005611741",
@@ -1614,12 +1614,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2054-10-01",
    "cedola": 4.3,
-   "prezzo": 91.2,
-   "ytm_lordo": 4.94,
-   "ytm_netto": 4.33,
+   "prezzo": 91.98,
+   "ytm_lordo": 4.88,
+   "ytm_netto": 4.28,
    "lotto": 1000,
-   "volume_mln": 51.482,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 44.561,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005668238",
@@ -1627,12 +1627,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2055-10-01",
    "cedola": 4.65,
-   "prezzo": 95.92,
-   "ytm_lordo": 4.98,
-   "ytm_netto": 4.35,
+   "prezzo": 96.84,
+   "ytm_lordo": 4.91,
+   "ytm_netto": 4.3,
    "lotto": 1000,
-   "volume_mln": 25.553,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 21.203,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005217390",
@@ -1640,12 +1640,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2067-03-01",
    "cedola": 2.8,
-   "prezzo": 65.73,
-   "ytm_lordo": 4.76,
-   "ytm_netto": 4.22,
+   "prezzo": 66.18,
+   "ytm_lordo": 4.73,
+   "ytm_netto": 4.19,
    "lotto": 1000,
-   "volume_mln": 13.174,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 10.015,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005441883",
@@ -1653,12 +1653,12 @@ window.TASSI = {
    "tipo": "BTP",
    "scadenza": "2072-03-01",
    "cedola": 2.15,
-   "prezzo": 54.45,
-   "ytm_lordo": 4.58,
-   "ytm_netto": 4.08,
+   "prezzo": 54.95,
+   "ytm_lordo": 4.53,
+   "ytm_netto": 4.04,
    "lotto": 1000,
-   "volume_mln": 52.729,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 29.69,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005388175",
@@ -1666,12 +1666,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2027-10-28",
    "cedola": 0.65,
-   "prezzo": 100.23,
-   "ytm_lordo": 0.39,
-   "ytm_netto": 0.31,
+   "prezzo": 100.07,
+   "ytm_lordo": 0.57,
+   "ytm_netto": 0.49,
    "lotto": 1000,
-   "volume_mln": 1.782,
-   "data_prezzo": "01/12/2026Guide\r\n\t\t(EndOfDay) al termine di ogni giornata di borsa aperta(indicativamente verso le 19).\r\n\t\t(Intraday) la raccolta dati si dovrebbe concludere indicativamente verso le 12.20\r\n\t\t\tconsiderando la data di regolamento dell'operazione pari a T+2 lavorativi escludendo solamente il sabato e la domenica.\r\n\t\t\tal lordo delle commissioni di compravendita.\r\n\t\t\t(Intraday)utilizzando il prezzo lettera/ask presente nel book. Considerate che il prezzo non è in tempo reale ma è ritardato a seconda del mercato da 15 a 20 minuti.\r\n\t\t\t(EndOfDay)utilizzando l'ultimo prezzo dello scambio se il titolo ha scambiato in giornata oppure il prezzo di riferimento del giorno precedente.\r\n\t\t\tutilizzando diversi tipi di calcolo:\r\n\t\t\t\r\n\t\t\t\tTasso Fisso: nel calcolo vengono utilizzati i flussi di cassa futuri che per definizione sono certi.\r\n\t\t\t\tRendimento minimo: nel calcolo viene utilizzata sempre la cedola minima prevista andando a non considerare eventuali bonus legati a condizioni particolari.\r\n\t\t\t\tRendimento calcolato: nel calcolo viene utilizzato il valore corrente dell'indice sottostante; in questo caso i dati sono significativi solo per confrontare titoli con caratteristiche simili.\r\n\t\t\t\tFirst Call: in caso di titolo callable il rendimento viene calcolato ipotizzando un richiamo del titolo alla prima scadenza utile.\r\n\t\t\t\r\n\t\t\r\n\t\tIl valore Z-spread è calcolato utilizzando come curva dei tassi i valori dell'IRS aggiornati al giorno precedente(due giorni precedenti per i dati Intraday) ed interpolati linearmente.\r\n\t\tStorico)-->\r\n\r\n\t\tI dati contenuti nella tabella sono i seguenti:\r\n\t\t\r\n\t\t\tCodice ISIN: codice ISIN del titolo\r\n\t\t\tDescrizione: descrizione del titolo\r\n\t\t\tDivisa: divisa di quotazione del titolo\r\n\t\t\tData scadenza: data scadenza del titolo\r\n\t\t\tLotto minimo: lotto minimo di negoziazione\r\n\t\t\tStatus: status del titolo(Senior, Junior, T2,...)\r\n\t\t\tMercato: mercato di quotazione del titolo dove è stato reperito il prezzo di riferimento\r\n\t\t\t(EndOfDay)Prezzo: può essere il last price se il titolo ha scambiato nella giornata o il prezzo di riferimento del giorno precedente se il titolo non ha scambiato. \r\n\t\t\t(Intraday)Prezzo Ask: è il primo prezzo ask rilevato nel book. \r\n\t\t\tVolume: volume giornaliero o volume a data/ora rilevamento\r\n\t\t\tVR: valore pomposamente chiamato Volume rating. Il valore è così calcolato: viene calcolata la media dei volumi giornalieri negli ultimi 20 giorni, il valore viene convertito in Euro utilizzando l'ultimo cambio disponibile e viene quindi assegnato un valore da 0 a 4 considerando i seguenti range:\r\n\t\t\t\t\r\n\t\t\t\t\t0: nessuno scambio nel periodo considerato\r\n\t\t\t\t\t1: volume medio compreso tra 0 e 100.000\r\n\t\t\t\t\t2: volume medio compreso tra 100.000 e 1.000.000\r\n\t\t\t\t\t3: volume medio compreso tra 1.000.000 e 2.500.000\r\n\t\t\t\t\t4: volume medio superiore a 2.500.000 \r\n\t\t\t\t\r\n\t\t\tYield(Lordo): rendimento lordo calcolato utilizzando la metodologia del tasso interno di rendimento\r\n\t\t\tYield(Netto): rendimento netto calcolato utilizzando la metodologia del tasso interno di rendimento(il calcolo NON considera il bollo sul deposito titoli pagato trimestralmente/annualmente) \r\n\t\t\tYield(senza CG): rendimento netto senza considerare l'eventuale addebito del capital gain calcolato utilizzando la metodologia del tasso interno di rendimento(il calcolo NON considera il bollo sul deposito titoli pagato trimestralmente/annualmente) \r\n\t\t\tDuration: Duration\r\n\t\t\tZ-spread: la Z-spread solo per i titoli quotati in Euro calcolato considerando i valori IRS aggiornati al giorno precedente\r\n\t\t\tCalculator: facendo click o tap sull'icona si apre la pagina del calcolatore\r\n\t\t\r\n\t\t\r\n\t\t\r\n\t\tI dati possono essere filtrati utilizzando i seguenti filtri disponibili nella sezione Filters:\r\n\t\t\r\n\t\t\r\n\t\tTipo dato\r\n\t\tEndOfDay - estrae i dati calcolati a fine giornataIntraday - estrae i dati calcolati durante la giornata\r\n\t\tEmittente\r\n\t\tDivisa\r\n\t\tLotto minimo\r\n\t\tStatus\r\n\t\tPrezzo\r\n\t\t\r\n\t\tnessuna selezione -  Nessun filtro\r\n\t\t\r\n\t\tminore di 100 - estrae solo i titoli con prezzo minore di 100\r\n\t\t\r\n\t\tmaggiore di 100 - estrae solo i titoli con prezzo maggiore di 100\r\n\t\t\r\n\t\tdiverso da 0 - non estrae i titoli che hanno prezzo uguale a 0. Tipicamente si riscontra questa casistica nei dati Intraday quando nel book non c'è alcuna proposta di vendita\r\n\t\t\r\n\t\t\r\n\t\tVolume rating\r\n\t\t\r\n\t\tYield lordo - Minimo\r\n\t\tYield netto - Minimo\r\n\t\tData scadenza\r\n\t\t\r\n\t\t\r\n\t\t\r\n\t\t\r\n\t\t\r\n\t\tCosa può generare rendimenti non corretti/non significativi:\r\n\t\t\r\n\t\t\r\n\t\tprezzo non aggiornato in caso di titoli poco liquidi\r\n\t\tdata di regolamento non corretta(le festività come il Natale piuttosto che il ferragosto non vengono considerate)\r\n\t\ti prezzi vengono acquisiti in automatico senza presidio; eventuali malfunzionamenti dell'applicazione non sono presidiati\r\n\t\terrata parametrizzazione del titolo\r\n\t\t\r\n\t\ta fronte di tutto ciò vi consiglio prima di operare di verificare l'effettivo rendimento utilizzando gli altri strumenti messi a disposizione della rete\r\n\t\tPer segnalare anomalie, malfunzionamenti, dati non aggiornati e richieste di censimento nuovi titoli vi invito a scrivere  qui"
+   "volume_mln": 2.527,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005532723",
@@ -1679,12 +1679,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2028-03-14",
    "cedola": 2.0,
-   "prezzo": 101.15,
-   "ytm_lordo": 1.09,
-   "ytm_netto": 0.85,
+   "prezzo": 100.85,
+   "ytm_lordo": 1.33,
+   "ytm_netto": 1.08,
    "lotto": 1000,
-   "volume_mln": 2.725,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 8.492,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005517195",
@@ -1692,12 +1692,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2028-11-22",
    "cedola": 1.6,
-   "prezzo": 100.82,
-   "ytm_lordo": 1.18,
-   "ytm_netto": 0.98,
+   "prezzo": 100.7,
+   "ytm_lordo": 1.24,
+   "ytm_netto": 1.04,
    "lotto": 1000,
-   "volume_mln": 5.082,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.165,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005497000",
@@ -1705,12 +1705,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2030-06-28",
    "cedola": 1.6,
-   "prezzo": 100.8,
-   "ytm_lordo": 1.37,
-   "ytm_netto": 1.17,
+   "prezzo": 100.73,
+   "ytm_lordo": 1.39,
+   "ytm_netto": 1.19,
    "lotto": 1000,
-   "volume_mln": 2.486,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.32,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005713547",
@@ -1718,12 +1718,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2031-06-23",
    "cedola": 1.6,
-   "prezzo": 99.91,
-   "ytm_lordo": 1.63,
-   "ytm_netto": 1.42,
+   "prezzo": 99.81,
+   "ytm_lordo": 1.65,
+   "ytm_netto": 1.44,
    "lotto": 1000,
-   "volume_mln": 6.971,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.783,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005648255",
@@ -1731,12 +1731,12 @@ window.TASSI = {
    "tipo": "BTPItalia",
    "scadenza": "2032-06-04",
    "cedola": 1.85,
-   "prezzo": 101.48,
+   "prezzo": 101.5,
    "ytm_lordo": 1.57,
    "ytm_netto": 1.34,
    "lotto": 1000,
-   "volume_mln": 3.021,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.375,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005246134",
@@ -1744,12 +1744,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2028-05-15",
    "cedola": 1.3,
-   "prezzo": 99.77,
-   "ytm_lordo": 1.47,
-   "ytm_netto": 1.28,
+   "prezzo": 99.74,
+   "ytm_lordo": 1.49,
+   "ytm_netto": 1.3,
    "lotto": 1000,
-   "volume_mln": 0.048,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.661,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005543803",
@@ -1757,12 +1757,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2029-05-15",
    "cedola": 1.5,
-   "prezzo": 99.87,
-   "ytm_lordo": 1.56,
-   "ytm_netto": 1.35,
+   "prezzo": 99.81,
+   "ytm_lordo": 1.59,
+   "ytm_netto": 1.38,
    "lotto": 1000,
-   "volume_mln": 0.329,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.241,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005387052",
@@ -1770,12 +1770,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2030-05-15",
    "cedola": 0.4,
-   "prezzo": 96.0,
-   "ytm_lordo": 1.6,
-   "ytm_netto": 1.41,
+   "prezzo": 96.07,
+   "ytm_lordo": 1.59,
+   "ytm_netto": 1.39,
    "lotto": 1000,
-   "volume_mln": 0.052,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.607,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005657348",
@@ -1783,12 +1783,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2031-08-15",
    "cedola": 1.1,
-   "prezzo": 97.49,
-   "ytm_lordo": 1.66,
-   "ytm_netto": 1.46,
+   "prezzo": 97.38,
+   "ytm_lordo": 1.69,
+   "ytm_netto": 1.48,
    "lotto": 1000,
-   "volume_mln": 0.544,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.842,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005138828",
@@ -1796,12 +1796,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2032-09-15",
    "cedola": 1.25,
-   "prezzo": 97.46,
-   "ytm_lordo": 1.72,
-   "ytm_netto": 1.51,
+   "prezzo": 97.59,
+   "ytm_lordo": 1.7,
+   "ytm_netto": 1.49,
    "lotto": 1000,
-   "volume_mln": 3.939,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 2.079,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005482994",
@@ -1809,12 +1809,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2033-05-15",
    "cedola": 0.1,
-   "prezzo": 88.91,
-   "ytm_lordo": 1.95,
-   "ytm_netto": 1.71,
+   "prezzo": 89.0,
+   "ytm_lordo": 1.93,
+   "ytm_netto": 1.7,
    "lotto": 1000,
-   "volume_mln": 0.334,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.23,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0003745541",
@@ -1822,12 +1822,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2035-09-15",
    "cedola": 2.35,
-   "prezzo": 102.56,
+   "prezzo": 102.54,
    "ytm_lordo": 2.04,
    "ytm_netto": 1.75,
    "lotto": 1000,
-   "volume_mln": 0.019,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.025,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005588881",
@@ -1835,12 +1835,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2036-05-15",
    "cedola": 1.8,
-   "prezzo": 95.81,
+   "prezzo": 95.82,
    "ytm_lordo": 2.31,
    "ytm_netto": 2.02,
    "lotto": 1000,
-   "volume_mln": 0.347,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.002,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005725160",
@@ -1848,12 +1848,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2037-02-15",
    "cedola": 2.0,
-   "prezzo": 96.35,
+   "prezzo": 96.32,
    "ytm_lordo": 2.42,
    "ytm_netto": 2.12,
    "lotto": 1000,
-   "volume_mln": 4.227,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.554,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005547812",
@@ -1861,12 +1861,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2039-05-15",
    "cedola": 2.4,
-   "prezzo": 98.7,
-   "ytm_lordo": 2.54,
-   "ytm_netto": 2.22,
+   "prezzo": 98.78,
+   "ytm_lordo": 2.53,
+   "ytm_netto": 2.21,
    "lotto": 1000,
-   "volume_mln": 0.103,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 6.719,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0004545890",
@@ -1874,12 +1874,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2041-09-15",
    "cedola": 2.55,
-   "prezzo": 101.28,
-   "ytm_lordo": 2.46,
-   "ytm_netto": 2.14,
+   "prezzo": 101.54,
+   "ytm_lordo": 2.44,
+   "ytm_netto": 2.12,
    "lotto": 1000,
-   "volume_mln": 0.464,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.139,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005706293",
@@ -1887,12 +1887,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2046-02-15",
    "cedola": 2.25,
-   "prezzo": 92.26,
-   "ytm_lordo": 2.79,
-   "ytm_netto": 2.45,
+   "prezzo": 92.9,
+   "ytm_lordo": 2.75,
+   "ytm_netto": 2.41,
    "lotto": 1000,
-   "volume_mln": 0.808,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.011,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005436701",
@@ -1900,12 +1900,12 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2051-05-15",
    "cedola": 0.15,
-   "prezzo": 55.72,
-   "ytm_lordo": 2.63,
-   "ytm_netto": 2.37,
+   "prezzo": 56.1,
+   "ytm_lordo": 2.6,
+   "ytm_netto": 2.34,
    "lotto": 1000,
-   "volume_mln": 2.776,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 0.4,
+   "data_prezzo": "2026-12-03"
   },
   {
    "isin": "IT0005647273",
@@ -1913,30 +1913,30 @@ window.TASSI = {
    "tipo": "BTPi",
    "scadenza": "2056-05-15",
    "cedola": 2.55,
-   "prezzo": 93.52,
-   "ytm_lordo": 2.9,
-   "ytm_netto": 2.54,
+   "prezzo": 94.25,
+   "ytm_lordo": 2.86,
+   "ytm_netto": 2.51,
    "lotto": 3000,
-   "volume_mln": 0.296,
-   "data_prezzo": "2026-12-01"
+   "volume_mln": 1.342,
+   "data_prezzo": "2026-12-03"
   }
  ],
  "fonti": {
   "titoli": {
    "fonte": "simpletoolsforinvestors.eu (prezzi MOT di fine giornata)",
-   "aggiornato": "2026-12-02"
+   "aggiornato": "2026-12-03"
   },
   "inflazione": {
    "fonte": "Eurostat prc_hicp_minr",
-   "aggiornato": "2026-12-02"
+   "aggiornato": "2026-12-03"
   },
   "bce_deposito": {
    "fonte": "BCE - tasso sui depositi",
-   "aggiornato": "2026-12-02"
+   "aggiornato": "2026-12-03"
   },
   "gov_euro_7a": {
    "fonte": "BCE - curva titoli di Stato area euro, 7 anni",
-   "aggiornato": "2026-12-01"
+   "aggiornato": "2026-12-02"
   }
  },
  "inflazione": {
@@ -1947,6 +1947,6 @@ window.TASSI = {
  },
  "bce_deposito": 2.5,
  "gov_euro_7a": 3.656,
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-03",
  "avvisi": []
 };
