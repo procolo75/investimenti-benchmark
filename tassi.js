@@ -1924,19 +1924,19 @@ window.TASSI = {
  "fonti": {
   "titoli": {
    "fonte": "simpletoolsforinvestors.eu (prezzi MOT di fine giornata)",
-   "aggiornato": "2026-12-23"
+   "aggiornato": "2026-12-24"
   },
   "inflazione": {
    "fonte": "Eurostat prc_hicp_minr",
-   "aggiornato": "2026-12-23"
+   "aggiornato": "2026-12-24"
   },
   "bce_deposito": {
    "fonte": "BCE - tasso sui depositi",
-   "aggiornato": "2026-12-23"
+   "aggiornato": "2026-12-24"
   },
   "gov_euro_7a": {
    "fonte": "BCE - curva titoli di Stato area euro, 7 anni",
-   "aggiornato": "2026-12-22"
+   "aggiornato": "2026-12-23"
   }
  },
  "inflazione": {
@@ -1946,7 +1946,7 @@ window.TASSI = {
   "indice": "IPCA (HICP) Italia"
  },
  "bce_deposito": 2.75,
- "gov_euro_7a": 3.604,
- "aggiornato": "2026-12-23",
+ "gov_euro_7a": 3.625,
+ "aggiornato": "2026-12-24",
  "avvisi": []
 };
