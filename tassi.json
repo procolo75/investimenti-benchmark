@@ -1924,19 +1924,19 @@
  "fonti": {
   "titoli": {
    "fonte": "simpletoolsforinvestors.eu (prezzi MOT di fine giornata)",
-   "aggiornato": "2026-12-25"
+   "aggiornato": "2026-12-29"
   },
   "inflazione": {
    "fonte": "Eurostat prc_hicp_minr",
-   "aggiornato": "2026-12-25"
+   "aggiornato": "2026-12-29"
   },
   "bce_deposito": {
    "fonte": "BCE - tasso sui depositi",
-   "aggiornato": "2026-12-25"
+   "aggiornato": "2026-12-29"
   },
   "gov_euro_7a": {
    "fonte": "BCE - curva titoli di Stato area euro, 7 anni",
-   "aggiornato": "2026-12-23"
+   "aggiornato": "2026-12-24"
   }
  },
  "inflazione": {
@@ -1946,7 +1946,7 @@
   "indice": "IPCA (HICP) Italia"
  },
  "bce_deposito": 2.75,
- "gov_euro_7a": 3.625,
- "aggiornato": "2026-12-25",
+ "gov_euro_7a": 3.627,
+ "aggiornato": "2026-12-29",
  "avvisi": []
 }
