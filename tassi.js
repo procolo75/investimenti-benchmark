@@ -1911,15 +1911,15 @@ window.TASSI = {
  "fonti": {
   "titoli": {
    "fonte": "simpletoolsforinvestors.eu (prezzi MOT di fine giornata)",
-   "aggiornato": "2026-12-31"
+   "aggiornato": "2027-01-01"
   },
   "inflazione": {
    "fonte": "Eurostat prc_hicp_minr",
-   "aggiornato": "2026-12-31"
+   "aggiornato": "2027-01-01"
   },
   "bce_deposito": {
    "fonte": "BCE - tasso sui depositi",
-   "aggiornato": "2026-12-30"
+   "aggiornato": "2027-01-01"
   },
   "gov_euro_7a": {
    "fonte": "BCE - curva titoli di Stato area euro, 7 anni",
@@ -1934,6 +1934,6 @@ window.TASSI = {
  },
  "bce_deposito": 2.75,
  "gov_euro_7a": 3.668,
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "avvisi": []
 };
